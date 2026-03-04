@@ -1,0 +1,10 @@
+components :
+components are mainly used to create a small are large peices of ui's split into  different files 
+components is the only common name to handle your ui's 
+which means holding a html elements inside a function or class 
+that is called component in react , basicaly multiple components making a webpage 
+webpages making a website
+
+class , functions - components , after the hook react 15 , the industry mved to functional component 
+the java script function which returns html elements as a ui that is called component
+
