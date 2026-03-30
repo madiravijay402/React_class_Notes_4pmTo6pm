@@ -1,7 +1,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import withLayout from '../hoc/withLayout';
-import { useCareerData } from '../hooks/useCareerData';
+import { useCareerData } from '../hooks/useCareerData.jsx';
 import { ChevronRight, Target, Zap } from 'lucide-react';
 
 const CareerSuggestions = () => {
